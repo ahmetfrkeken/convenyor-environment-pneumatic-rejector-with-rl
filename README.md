@@ -1,6 +1,6 @@
 # Dynamic Pneumatic Rejector and Belt Speed Synchronization on High-Speed Conveyor Lines: A Tabular Q-Learning Approach
 
-**[Ahmet Faruk EKEN]** · [Deep Reinforcement Learning], [Bursa Technical University] · [November 2026]
+**Ahmet Faruk EKEN** · Deep Reinforcement Learning, Bursa Technical University · November 2026
 
 ---
 
